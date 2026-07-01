@@ -1,0 +1,3 @@
+/pasteur/helix/projects/BioIT/19721_Esquinas/Results/GSE227261_ATACseq/Trial_2/bowtie2/merged_library/macs2/narrow_peak/Day6_Flagellin_REP1.mLb.clN_peaks.narrowPeak
+/pasteur/helix/projects/BioIT/19721_Esquinas/Results/GSE227261_ATACseq/Trial_2/bowtie2/merged_library/macs2/narrow_peak/Day6_Flagellin_REP2.mLb.clN_peaks.narrowPeak
+/pasteur/helix/projects/BioIT/19721_Esquinas/Results/GSE227261_ATACseq/Trial_2/bowtie2/merged_library/macs2/narrow_peak/Day6_Flagellin_REP3.mLb.clN_peaks.narrowPeak

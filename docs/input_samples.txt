@@ -1,0 +1,3 @@
+path/to/your/data/Sample1_REP1.narrowPeak
+path/to/your/data/Sample1_REP2.narrowPeak
+path/to/your/data/Sample1_REP3.narrowPeak
